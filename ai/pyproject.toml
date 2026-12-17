@@ -1,0 +1,31 @@
+[project]
+name = "golfhead-ai"
+version = "0.1.0"
+description = "Local (offline after setup) ControlNet + LoRA rendering for golfhead_tool"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.7",
+    "torchvision>=0.22",
+    "diffusers>=0.33",
+    "transformers>=4.50",
+    "accelerate>=1.5",
+    "peft>=0.15",
+    "safetensors>=0.5",
+    "huggingface-hub>=0.30",
+    "opencv-python-headless>=4.10",
+    "pymupdf>=1.25",
+    "numpy>=2.0",
+    "pillow>=11.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

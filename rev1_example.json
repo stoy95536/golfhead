@@ -1,0 +1,4 @@
+{
+  "geometry": { "loft_deg": 9.0 },
+  "shape": { "bulge_radius_mm": 300.0, "face_top_round_mm": 2.5 }
+}

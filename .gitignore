@@ -1,0 +1,19 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# generated drawings and renders
+out/
+
+# AI: downloaded base models, trained weights, extracted training images
+ai/models/
+ai/lora/
+ai/lora_v1/
+ai/data/
+
+# brand catalogue PDFs (training source, not redistributed)
+examples/(3)*/
+
+# customer specs and reference images stay local
+examples/
